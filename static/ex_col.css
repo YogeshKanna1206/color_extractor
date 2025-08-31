@@ -1,0 +1,64 @@
+
+#dropZone {
+  border: 2px dashed #777;
+  border-radius: 12px;
+  text-align: center;
+  margin: 80px auto;
+  padding: 80px;
+  width: 50%;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.8);  /* soft glassy background */
+  backdrop-filter: blur(6px);            /* subtle blur effect */
+  color: #333;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* light shadow */
+}
+
+#dropZone:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: scale(1.02);
+}
+
+
+#title {
+  text-align: center;
+  font-size: 28px;
+  color: #222;
+  margin-top: 40px;
+}
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e0eafc;
+
+  color: #222;
+}
+
+/* Buttons */
+button {
+  background: #4CAF50;
+  color: white;
+  border: 2px solid #3d8c40;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1); /* subtle lift */
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #45a049;
+  border-color: #2f6e32;
+  transform: scale(1.05);
+}
+
+button:active {
+  background: #3d8c40;
+  border-color: #255a29;
+  transform: scale(0.98);
+}
+

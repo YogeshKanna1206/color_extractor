@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Color Extractor</title>
+    <link rel="stylesheet" href="static/ex_col.css">
+
+  </head>
+  <body>
+    <h1 id="title">Upload Your PDF</h1>
+    <form id="uploadForm" action="/" method="post" enctype="multipart/form-data">
+        <div id="dropZone">
+          <p>Drag & Drop your Image here or click to upload</p>
+          <input type="file" id="imgFile" name="image" accept="image/*" hidden>
+        </div>
+        <button type="submit">Upload</button>
+  </form>
+    <p id="fileName"></p>
+    <script src="static/ex_col.js"></script>
+  </body>
+</html>
